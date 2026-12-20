@@ -1,0 +1,55 @@
+/* =========================================================================
+   DESIGN TOKENS — Piushi Sharma Portfolio
+   Soft pastel editorial journal aesthetic
+   ========================================================================= */
+
+:root {
+  /* Core pastel palette */
+  --cream: #FDF9F4;
+  --cream-warm: #F9F2EA;
+  --paper: #FFFDFB;
+  --lavender: #D8CCF2;
+  --lavender-soft: #F3EFFB;
+  --lavender-mid: #BFAEEB;
+  --lavender-deep: #7B63BA;
+  --lilac: #E9E1F9;
+  --blush: #F7D7E0;
+  --blush-soft: #FDF2F5;
+  --blush-deep: #B55C78;
+  --sage: #CBE0D0;
+  --sage-soft: #EFF6F1;
+  --sage-deep: #4A6D55;
+  --butter: #FBF0D1;
+
+  /* Typography inks (WCAG AA+ contrast on cream/paper) */
+  --ink: #352D3D;
+  --ink-soft: #5D5368;
+  --ink-muted: #786D84;
+
+  /* Borders & subtle shadows */
+  --line: rgba(116, 98, 140, 0.16);
+  --line-strong: rgba(116, 98, 140, 0.28);
+  --shadow-soft: 0 10px 30px rgba(74, 56, 96, 0.06);
+  --shadow-card: 0 16px 40px rgba(74, 56, 96, 0.08);
+  --shadow-hover: 0 22px 48px rgba(74, 56, 96, 0.12);
+  --shadow-tape: 0 2px 6px rgba(74, 56, 96, 0.08);
+
+  /* Fonts */
+  --font-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-hand: 'Caveat', 'Comic Sans MS', cursive;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing & Layout */
+  --container-max: 1160px;
+  --nav-height: 76px;
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-soft);
+  --transition-med: 320ms var(--ease-soft);
+}

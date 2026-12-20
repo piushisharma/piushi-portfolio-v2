@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta Tags -->
+  <title>Piushi Sharma ♡ — Student Developer &amp; Lifelong Learner</title>
+  <meta name="title" content="Piushi Sharma ♡ — Student Developer & Lifelong Learner">
+  <meta name="description" content="Personal portfolio of Piushi Sharma, a first-year B.Tech Computer Science and Engineering student at Newton School of Technology exploring Python, web development, AI/ML, robotics, and open source.">
+  <meta name="author" content="Piushi Sharma">
+  <meta name="theme-color" content="#FDF9F4">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Piushi Sharma ♡ — Student Developer & Lifelong Learner">
+  <meta property="og:description" content="Still learning, always building, and curious about what's next. Explore my projects, SnAI coursework, and open-source journey.">
+  <meta property="og:image" content="assets/piushi-hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Piushi Sharma ♡ — Student Developer & Lifelong Learner">
+  <meta name="twitter:description" content="First-year B.Tech CSE student at Newton School of Technology exploring coding, AI, and web development.">
+  <meta name="twitter:image" content="assets/piushi-hero.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Google Fonts: Fraunces (elegant serif), DM Sans (clean body), Caveat (handwritten notes), JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <a href="#main-content" class="sr-only">Skip to main content</a>
+  <div class="paper-texture" aria-hidden="true"></div>
+
+  <!-- =====================================================================
+       NAVIGATION BAR
+       ===================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Piushi Sharma Home">
+        <span>piushi</span>
+        <span class="brand-heart" aria-hidden="true">♡</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#journey" class="nav-link">Journey</a>
+        <a href="#learning" class="nav-link">Notebook</a>
+        <a href="#opensource" class="nav-link">Open Source</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="sparkle-toggle"
+          id="sparkle-toggle"
+          aria-label="Toggle subtle cursor sparkles"
+          aria-pressed="true"
+          title="Toggle cursor sparkles"
+        >✦</button>
+        <a href="#contact" class="btn btn-blush btn-sm">Say hello ♡</a>
+        <button
+          type="button"
+          class="menu-btn"
+          id="menu-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
+    <a href="#about" class="mobile-link">About Me</a>
+    <a href="#skills" class="mobile-link">Skills &amp; Interests</a>
+    <a href="#projects" class="mobile-link">My Projects</a>
+    <a href="#journey" class="mobile-link">My Journey</a>
+    <a href="#learning" class="mobile-link">Currently Learning ☁️</a>
+    <a href="#opensource" class="mobile-link">Open Source</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </nav>
+
+  <main id="main-content">
+    <!-- ===================================================================
+         A. HERO SECTION
+         =================================================================== -->
+    <section class="hero" id="home">
+      <!-- Subtle floating pastel doodles -->
+      <svg class="doodle doodle-1" width="38" height="38" viewBox="0 0 38 38" fill="none" aria-hidden="true">
+        <path d="M19 3c1.6 10 5 13.4 15 15-10 1.6-13.4 5-15 15-1.6-10-5-13.4-15-15 10-1.6 13.4-5 15-15Z" fill="#D8CCF2"/>
+      </svg>
+      <svg class="doodle doodle-2" width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+        <circle cx="17" cy="9" r="5.5" fill="#F7D7E0"/>
+        <circle cx="25" cy="17" r="5.5" fill="#F7D7E0"/>
+        <circle cx="17" cy="25" r="5.5" fill="#F7D7E0"/>
+        <circle cx="9" cy="17" r="5.5" fill="#F7D7E0"/>
+        <circle cx="17" cy="17" r="4.5" fill="#FBF0D1"/>
+      </svg>
+      <svg class="doodle doodle-3" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+        <path d="M14 2c1.2 7.5 3.5 9.8 11 11-7.5 1.2-9.8 3.5-11 11-1.2-7.5-3.5-9.8-11-11 7.5-1.2 9.8-3.5 11-11Z" fill="#CBE0D0"/>
+      </svg>
+      <svg class="doodle doodle-4" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle cx="12" cy="12" r="7" fill="#F7D7E0" opacity="0.7"/>
+      </svg>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="learning-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Currently learning: Python, JavaScript &amp; AI concepts</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm Piushi <span class="hero-heart" aria-hidden="true">♡</span>
+          </h1>
+
+          <p class="hero-tagline">
+            First-year CS student, aspiring developer, and lifelong learner.
+          </p>
+
+          <p class="hero-intro">
+            I'm a curious computer science student exploring the world of coding, AI, and technology. I love turning ideas into little projects, experimenting with new tools, and learning something new every day.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore my projects</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a href="https://github.com/piushisharma" target="_blank" rel="noopener noreferrer" class="btn btn-soft">
+              <span>Visit GitHub</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="hero-hand-note">
+            <span aria-hidden="true">✦</span>
+            <span>"Still learning, always building, and curious about what's next."</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="polaroid-frame">
+            <span class="washi-tape washi-lavender" aria-hidden="true"></span>
+            <div class="polaroid-image-wrap">
+              <img
+                src="assets/piushi-hero.jpg"
+                alt="Pastel watercolor illustration of Piushi Sharma with a sticker-covered laptop, matcha mug, lavender hair ribbon, sparkles, flowers, and a tiny peeking robot."
+                width="640"
+                height="640"
+              >
+            </div>
+            <figcaption class="polaroid-caption">
+              <span class="hand">learning in public ♡</span>
+              <span class="polaroid-year">B.Tech '26–'30</span>
+            </figcaption>
+          </figure>
+
+          <span class="float-sticker sticker-nst" aria-label="Studying at Newton School of Technology">
+            <span>🎓</span>
+            <span>Newton School of Tech</span>
+          </span>
+          <span class="float-sticker sticker-wb" aria-label="Originally from West Bengal, India">
+            <span>🌸</span>
+            <span>West Bengal, India</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cute editorial ribbon marquee -->
+    <div class="ribbon" aria-hidden="true">
+      <div class="ribbon-track">
+        <span>still learning <b class="ribbon-star">✦</b> always building <b class="ribbon-star">♡</b> python &amp; web dev <b class="ribbon-star">✦</b> ai curiosity <b class="ribbon-star">♡</b> open source <b class="ribbon-star">✦</b> robotics &amp; systems <b class="ribbon-star">♡</b> newton school of technology <b class="ribbon-star">✦</b></span>
+        <span>still learning <b class="ribbon-star">✦</b> always building <b class="ribbon-star">♡</b> python &amp; web dev <b class="ribbon-star">✦</b> ai curiosity <b class="ribbon-star">♡</b> open source <b class="ribbon-star">✦</b> robotics &amp; systems <b class="ribbon-star">♡</b> newton school of technology <b class="ribbon-star">✦</b></span>
+      </div>
+    </div>
+
+    <!-- ===================================================================
+         B. ABOUT ME
+         =================================================================== -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <span class="section-eyebrow blush">✿ 01 · About me</span>
+          <h2 class="section-title">Beginning my journey with <em>curiosity</em> first.</h2>
+
+          <p>
+            I'm <strong>Piushi Sharma</strong>, a first-year B.Tech Computer Science and Engineering student at <strong>Newton School of Technology</strong>, originally from West Bengal, India.
+          </p>
+          <p>
+            I am right at the beginning of my programming journey — learning Python, HTML, CSS, JavaScript, Git, and core AI concepts from the ground up. Instead of waiting until I feel "ready," I enjoy learning by building small, honest projects, breaking things, reading error messages, and figuring out how technology actually works under the hood.
+          </p>
+          <p>
+            I'm especially drawn to making technical ideas approachable, exploring open-source communities, and imagining where software meets the physical world through AI and robotics.
+          </p>
+
+          <div class="about-facts">
+            <span class="fact-chip">🌸 B.Tech CSE · First Year</span>
+            <span class="fact-chip">💻 Learning by building</span>
+            <span class="fact-chip">🤖 Curious about AI &amp; Robotics</span>
+          </div>
+        </div>
+
+        <aside class="note-card reveal" aria-label="Personal note from Piushi">
+          <span class="washi-tape washi-blush" aria-hidden="true"></span>
+          <span class="note-label">journal page · no. 01</span>
+          <blockquote class="note-quote">
+            “I'm not trying to know everything today. I'm trying to learn something new every day and become better at what I build.”
+          </blockquote>
+          <div class="note-sign">
+            <span>— Piushi ♡</span>
+            <span class="note-stamp">honest learner</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         C. MY SKILLS & LEARNING JOURNEY
+         =================================================================== -->
+    <section class="section section-tint-lavender" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">✦ 02 · Skills &amp; curiosity</span>
+          <h2 class="section-title">What I've <em>practised</em> &amp; what I'm learning.</h2>
+          <p class="section-subtitle">
+            No fake percentage bars here — just an honest snapshot of the tools I've practised in class or projects, the ones I'm actively learning, and the fields I'm excited to explore next.
+          </p>
+        </div>
+
+        <div class="skills-legend reveal" aria-label="Skill status legend">
+          <span class="status-pill status-practised">● Practised</span>
+          <span class="status-pill status-learning">◐ Currently Learning</span>
+          <span class="status-pill status-curious">♡ Interested / Exploring</span>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon lavender" aria-hidden="true">🐍</div>
+              <h3>Programming</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span>Python</span>
+                <span class="status-pill status-practised">Practised</span>
+              </li>
+              <li class="skill-item">
+                <span>Programming fundamentals</span>
+                <span class="status-pill status-practised">Practised</span>
+              </li>
+              <li class="skill-item">
+                <span>Problem solving</span>
+                <span class="status-pill status-learning">Learning</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon blush" aria-hidden="true">🎀</div>
+              <h3>Web Dev</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span>HTML</span>
+                <span class="status-pill status-practised">Practised</span>
+              </li>
+              <li class="skill-item">
+                <span>CSS</span>
+                <span class="status-pill status-practised">Practised</span>
+              </li>
+              <li class="skill-item">
+                <span>JavaScript</span>
+                <span class="status-pill status-learning">Learning</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon sage" aria-hidden="true">🧰</div>
+              <h3>Tools</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span>Git</span>
+                <span class="status-pill status-practised">Practised</span>
+              </li>
+              <li class="skill-item">
+                <span>GitHub</span>
+                <span class="status-pill status-practised">Practised</span>
+              </li>
+              <li class="skill-item">
+                <span>VS Code</span>
+                <span class="status-pill status-practised">Practised</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon butter" aria-hidden="true">✨</div>
+              <h3>Interests</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span>Artificial Intelligence</span>
+                <span class="status-pill status-curious">Exploring</span>
+              </li>
+              <li class="skill-item">
+                <span>Machine Learning</span>
+                <span class="status-pill status-learning">Learning</span>
+              </li>
+              <li class="skill-item">
+                <span>Robotics</span>
+                <span class="status-pill status-curious">Exploring</span>
+              </li>
+              <li class="skill-item">
+                <span>Open Source</span>
+                <span class="status-pill status-learning">Learning</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         D. MY PROJECTS — MOST IMPORTANT SECTION
+         =================================================================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="projects-top reveal">
+          <div class="section-header">
+            <span class="section-eyebrow sage">🌿 03 · Project gallery</span>
+            <h2 class="section-title">Little things I've <em>built &amp; explored.</em></h2>
+            <p class="section-subtitle">
+              Every project here is verified from my GitHub repositories, complete with honest tech stacks and what I learned along the way.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="ai">AI &amp; Systems</button>
+            <button type="button" class="filter-btn" data-filter="web">Web Dev</button>
+            <button type="button" class="filter-btn" data-filter="opensource">Open Source</button>
+          </div>
+        </div>
+
+        <!-- Dynamically rendered from data/projects.js so adding future projects is effortless! -->
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         E. MY JOURNEY TIMELINE
+         =================================================================== -->
+    <section class="section section-tint-blush" id="journey">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow blush">🌷 04 · My journey</span>
+          <h2 class="section-title">One tiny milestone at a <em>time.</em></h2>
+          <p class="section-subtitle">
+            Dates are shown only where verified from my GitHub repositories and public activity.
+          </p>
+        </div>
+
+        <ol class="timeline" style="list-style: none;">
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-date">2026</span>
+              <h3>Started B.Tech CSE at Newton School of Technology</h3>
+              <p>Took my first big step into computer science, trading curiosity about how apps and machines work for hands-on learning.</p>
+            </div>
+          </li>
+
+          <li class="timeline-item blush reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-date">2026</span>
+              <h3>Began learning programming fundamentals</h3>
+              <p>Started with Python, HTML, core problem-solving logic, and getting comfortable reading errors instead of fearing them.</p>
+            </div>
+          </li>
+
+          <li class="timeline-item sage reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-date">Aug – Oct 2026</span>
+              <h3>First portfolio &amp; early open-source steps</h3>
+              <p>Published my first personal portfolio (<code>my-portfolio</code>), opened my first DevForge PR (<code>#198</code>, merged!), and began exploring collaborative GitHub workflows.</p>
+            </div>
+          </li>
+
+          <li class="timeline-item blush reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-date">Oct 2026</span>
+              <h3>Built the FirstCommit early MVP</h3>
+              <p>Experimented with a full-stack onboarding assistant to help first-time open-source contributors read repositories and find beginner issues.</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-date">Nov 2026</span>
+              <h3>Created LLM Pipeline Explorer</h3>
+              <p>Built and deployed an interactive browser tool showing how plain text becomes tokens, numeric IDs, embeddings, and 3D similarity plots.</p>
+            </div>
+          </li>
+
+          <li class="timeline-item sage reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-date">Nov 2026</span>
+              <h3>Explored systems through SnAI coursework</h3>
+              <p>Completed <em>The Digital Detective</em> (Missions 00–08) investigating terminal CLI, operating systems, binary/UTF-8 encoding, Git branching, and networking.</p>
+            </div>
+          </li>
+
+          <li class="timeline-item blush reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-date">Dec 2026</span>
+              <h3>Growing through open-source documentation</h3>
+              <p>Forked <code>nst-org/Web-Dev-For-Beginners</code> and submitted 5 open pull requests improving docs, verifying roadmap claims, and fixing setup instructions.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         F. CURRENTLY LEARNING NOTEBOOK
+         =================================================================== -->
+    <section class="section" id="learning">
+      <div class="container">
+        <div class="notebook-wrap reveal">
+          <div class="notebook">
+            <span class="washi-tape washi-sage" aria-hidden="true"></span>
+            <div class="notebook-rings" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+
+            <div class="notebook-header">
+              <h2>What I'm currently learning ☁️</h2>
+              <span class="notebook-hint">you can tick these off too!</span>
+            </div>
+
+            <ul class="study-list" id="study-list">
+              <li class="study-item">
+                <label>
+                  <input type="checkbox" data-note-id="python-ps">
+                  <span class="study-item-text">
+                    <strong>Python and problem solving</strong>
+                    <span>Loops, functions, clean logic, and breaking problems into calm little steps.</span>
+                  </span>
+                </label>
+              </li>
+              <li class="study-item">
+                <label>
+                  <input type="checkbox" data-note-id="web-dev">
+                  <span class="study-item-text">
+                    <strong>Web development</strong>
+                    <span>Responsive layouts, semantic HTML, aesthetic CSS, and growing in JavaScript.</span>
+                  </span>
+                </label>
+              </li>
+              <li class="study-item">
+                <label>
+                  <input type="checkbox" data-note-id="ai-ml">
+                  <span class="study-item-text">
+                    <strong>AI and machine learning</strong>
+                    <span>Understanding tokens, embeddings, and foundational intuition behind modern models.</span>
+                  </span>
+                </label>
+              </li>
+              <li class="study-item">
+                <label>
+                  <input type="checkbox" data-note-id="dsa">
+                  <span class="study-item-text">
+                    <strong>Data structures and algorithms</strong>
+                    <span>Building strong mental models for how data is organized and searched efficiently.</span>
+                  </span>
+                </label>
+              </li>
+              <li class="study-item">
+                <label>
+                  <input type="checkbox" data-note-id="git-oss">
+                  <span class="study-item-text">
+                    <strong>Git and open-source collaboration</strong>
+                    <span>Branches, pull requests, clear commit messages, and reading real repositories.</span>
+                  </span>
+                </label>
+              </li>
+            </ul>
+
+            <div class="notebook-footer">
+              <span id="study-progress">0 of 5 study notes checked off</span>
+              <span class="hand" style="font-size: 1.25rem; color: var(--lavender-deep);">progress &gt; perfection ♡</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         G. OPEN SOURCE SECTION
+         =================================================================== -->
+    <section class="section section-tint-lavender" id="opensource">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">🌱 05 · Open source</span>
+          <h2 class="section-title">Learning out loud in <em>public repos.</em></h2>
+          <p class="section-subtitle">
+            Only real, publicly verifiable pull requests are listed below — clearly marked as merged or open.
+          </p>
+        </div>
+
+        <div class="os-grid">
+          <div class="os-intro-card reveal">
+            <span class="washi-tape washi-lavender" aria-hidden="true"></span>
+            <h3>Why I love open source</h3>
+            <p>
+              Open source turns coding from a solo desk activity into a shared library. Reading real repositories, verifying docs, and opening small pull requests has taught me more about teamwork and Git than memorizing syntax ever could.
+            </p>
+            <div class="os-disclaimer">
+              <strong>Honest note:</strong> My <code>Web-Dev-For-Beginners</code> repository is a <strong>fork</strong> of <code>nst-org/Web-Dev-For-Beginners</code> — I did not author the original curriculum. My contributions are the focused documentation and verification pull requests listed here.
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/piushisharma" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                GitHub Profile ↗
+              </a>
+              <a href="https://github.com/piushisharma/Web-Dev-For-Beginners" target="_blank" rel="noopener noreferrer" class="btn btn-lavender btn-sm">
+                Web-Dev-For-Beginners Fork ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="pr-log-card reveal">
+            <div class="pr-log-head">
+              <h3>Verified Public Pull Requests</h3>
+              <span class="mono" style="font-size: 0.74rem; color: var(--ink-muted);">from github.com/piushisharma</span>
+            </div>
+            <div class="pr-list" id="pr-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         H. CONTACT SECTION
+         =================================================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="postcard reveal">
+          <div class="postage-stamp" aria-hidden="true">
+            <span class="stamp-icon">🌸</span>
+            <span>AIR MAIL</span>
+            <span>2026</span>
+          </div>
+
+          <span class="section-eyebrow blush">✉ 06 · Say hello</span>
+          <h2>Let's connect &amp; <em>build together.</em></h2>
+          <p class="postcard-msg">
+            Have an idea, want to collaborate, or just want to say hello? My inbox is open! ♡
+          </p>
+
+          <div class="contact-links">
+            <a href="https://github.com/piushisharma" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <span>GitHub</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/piushi-sharma-a67708431" target="_blank" rel="noopener noreferrer" class="btn btn-lavender">
+              <span>LinkedIn</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a href="mailto:piushisharma12@gmail.com" class="btn btn-blush">
+              <span>Email me</span>
+              <span aria-hidden="true">✉</span>
+            </a>
+            <button type="button" class="btn btn-soft" id="copy-email-btn" data-email="piushisharma12@gmail.com">
+              <span>Copy email</span>
+              <span aria-hidden="true">📋</span>
+            </button>
+          </div>
+
+          <p class="contact-email-note">piushisharma12@gmail.com · always happy to learn from fellow builders ♡</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-msg">Made with curiosity and a little bit of code ♡</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#opensource">Open Source</a>
+        <a href="https://github.com/piushisharma" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/piushi-sharma-a67708431" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:piushisharma12@gmail.com">Email</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Piushi Sharma · Still learning, always building.</p>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">
+    ↑
+  </button>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">×</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
