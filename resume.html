@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Piushi Sharma — Resume</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream: #FDF9F4;
+      --paper: #FFFFFF;
+      --ink: #2E2636;
+      --ink-soft: #544A60;
+      --ink-muted: #70657D;
+      --lavender: #7B63BA;
+      --lavender-soft: #F3EFFB;
+      --blush: #B55C78;
+      --sage: #4A6D55;
+      --sage-soft: #EFF6F1;
+      --line: #E4DCEF;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 28px 16px;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 9.8pt;
+      line-height: 1.48;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .toolbar {
+      max-width: 210mm;
+      margin: 0 auto 14px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .toolbar a,
+    .toolbar button {
+      font: inherit;
+      font-size: 9.2pt;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 999px;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1.2px solid var(--line);
+      background: var(--paper);
+      color: var(--ink);
+    }
+
+    .toolbar button.primary {
+      background: var(--ink);
+      color: #FDF9F4;
+      border-color: var(--ink);
+    }
+
+    .page {
+      max-width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14mm 15mm;
+      box-shadow: 0 12px 32px rgba(74, 56, 96, 0.08);
+    }
+
+    .header {
+      border-bottom: 2px solid var(--lavender-soft);
+      padding-bottom: 11px;
+      margin-bottom: 13px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    h1 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 24pt;
+      font-weight: 600;
+      margin: 0 0 3px;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .headline {
+      margin: 0;
+      font-size: 10.2pt;
+      color: var(--lavender);
+      font-weight: 500;
+    }
+
+    .contact {
+      text-align: right;
+      font-size: 8.6pt;
+      color: var(--ink-soft);
+      line-height: 1.6;
+      white-space: nowrap;
+    }
+
+    .contact a {
+      color: var(--ink-soft);
+      text-decoration: none;
+      border-bottom: 1px dotted #CBBBE8;
+    }
+
+    .summary {
+      margin: 0 0 13px;
+      color: var(--ink-soft);
+      font-size: 9.4pt;
+      background: var(--cream);
+      border-left: 3px solid var(--lavender);
+      padding: 8px 12px;
+      border-radius: 0 8px 8px 0;
+    }
+
+    section {
+      margin-bottom: 13px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 8.4pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      color: var(--lavender);
+      margin: 0 0 7px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .entry {
+      margin-bottom: 9px;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .entry-title {
+      font-weight: 700;
+      font-size: 9.8pt;
+      color: var(--ink);
+    }
+
+    .entry-title a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .entry-date {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 7.9pt;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    .entry-sub {
+      font-size: 8.8pt;
+      color: var(--blush);
+      font-weight: 500;
+      margin: 1px 0 3px;
+    }
+
+    .entry-meta {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 7.7pt;
+      color: var(--sage);
+      margin-bottom: 3px;
+    }
+
+    ul {
+      margin: 2px 0 0;
+      padding-left: 16px;
+    }
+
+    li {
+      margin-bottom: 2px;
+      color: var(--ink-soft);
+      font-size: 9pt;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 7px 16px;
+      font-size: 9pt;
+    }
+
+    .skill-row strong {
+      color: var(--ink);
+    }
+
+    .skill-row span {
+      color: var(--ink-soft);
+    }
+
+    .pr-tag {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 7pt;
+      font-weight: 600;
+      padding: 1px 5px;
+      border-radius: 4px;
+      margin-left: 4px;
+      text-transform: uppercase;
+    }
+
+    .pr-tag.merged {
+      background: var(--lavender-soft);
+      color: var(--lavender);
+    }
+
+    .pr-tag.open {
+      background: var(--sage-soft);
+      color: var(--sage);
+    }
+
+    .links-line {
+      font-size: 8pt;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .links-line a {
+      color: var(--lavender);
+      text-decoration: none;
+    }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 0;
+      }
+      body {
+        background: #FFFFFF;
+        padding: 0;
+      }
+      .toolbar {
+        display: none;
+      }
+      .page {
+        max-width: none;
+        min-height: auto;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+        padding: 12mm 14mm;
+      }
+      a {
+        color: inherit;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .header { flex-direction: column; }
+      .contact { text-align: left; }
+      .skills-grid { grid-template-columns: 1fr; }
+      .page { padding: 20px 18px; min-height: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html">← Back to Portfolio</a>
+    <button type="button" class="primary" onclick="window.print()">Download / Print PDF</button>
+  </div>
+
+  <main class="page">
+    <header class="header">
+      <div>
+        <h1>Piushi Sharma</h1>
+        <p class="headline">First-Year B.Tech CSE Student · Aspiring Developer &amp; Lifelong Learner</p>
+      </div>
+      <div class="contact">
+        <div>West Bengal, India</div>
+        <div><a href="mailto:piushisharma12@gmail.com">piushisharma12@gmail.com</a></div>
+        <div><a href="https://github.com/piushisharma">github.com/piushisharma</a></div>
+        <div><a href="https://www.linkedin.com/in/piushi-sharma-a67708431">linkedin.com/in/piushi-sharma-a67708431</a></div>
+      </div>
+    </header>
+
+    <p class="summary">
+      Curious first-year Computer Science and Engineering student at Newton School of Technology learning Python, web development, AI/ML concepts, and computer systems by building small real projects and contributing documentation to open-source repositories.
+    </p>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Newton School of Technology</span>
+          <span class="entry-date">2026 – Present</span>
+        </div>
+        <div class="entry-sub">B.Tech in Computer Science and Engineering (First Year)</div>
+        <ul>
+          <li>Building foundations in programming, problem solving, web technologies, and System &amp; AI (SnAI) coursework.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills &amp; Interests</h2>
+      <div class="skills-grid">
+        <div class="skill-row"><strong>Programming:</strong> <span>Python (practised), fundamentals (practised), problem solving (learning)</span></div>
+        <div class="skill-row"><strong>Web Development:</strong> <span>HTML (practised), CSS (practised), JavaScript (learning)</span></div>
+        <div class="skill-row"><strong>Tools:</strong> <span>Git, GitHub, VS Code, macOS Terminal</span></div>
+        <div class="skill-row"><strong>Interests:</strong> <span>Artificial Intelligence, Machine Learning, Robotics, Open Source, DSA</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">LLM Pipeline Explorer</span>
+          <span class="entry-date">Nov 2026</span>
+        </div>
+        <div class="entry-meta">HTML · CSS · JavaScript · Plotly.js · Transformers.js</div>
+        <ul>
+          <li>Built and deployed an interactive single-file browser application visualizing how LLMs convert text into vocabularies, numeric token IDs, and embeddings.</li>
+          <li>Implemented spelling vs. semantic meaning vector comparisons (via Hugging Face Transformers.js), 3D reduction, cosine similarity, closest-pair lookup, and interactive Plotly.js plots.</li>
+        </ul>
+        <div class="links-line">
+          Live: <a href="https://llm-pipeline-explorer-nu.vercel.app/">llm-pipeline-explorer-nu.vercel.app</a> ·
+          GitHub: <a href="https://github.com/piushisharma/llm-pipeline-explorer">github.com/piushisharma/llm-pipeline-explorer</a>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">The Digital Detective — SnAI Mini System Report</span>
+          <span class="entry-date">Nov 2026</span>
+        </div>
+        <div class="entry-meta">Python 3 · macOS Terminal (CLI) · Git &amp; GitHub · Markdown</div>
+        <ul>
+          <li>Completed Missions 00–08 for System &amp; AI (SnAI) coursework covering IPOS basics, safe CLI navigation, OS processes &amp; permissions, compilers vs. interpreters, and networking/DNS diagnostics.</li>
+          <li>Wrote and ran Python scripts (<code>hello.py</code>, <code>number_converter.py</code>) for decimal/binary/hex conversion alongside sanitized terminal logs, feature branching, and pull request workflow practice.</li>
+        </ul>
+        <div class="links-line">
+          GitHub: <a href="https://github.com/piushisharma/digital-detective-8410">github.com/piushisharma/digital-detective-8410</a>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">FirstCommit (Early MVP)</span>
+          <span class="entry-date">Oct 2026</span>
+        </div>
+        <div class="entry-meta">React 18 · Vite · Express · Supabase · Octokit · Groq / Claude SDK</div>
+        <ul>
+          <li>Built an early full-stack, retro-OS styled onboarding assistant designed to help beginners understand GitHub repositories, explore file trees, find good first issues, and follow a 10-step contribution roadmap.</li>
+          <li>Configured Vercel deployment, SPA fallback routing, Supabase integration, and GitHub API exploration.</li>
+        </ul>
+        <div class="links-line">
+          Live: <a href="https://firstcommit-indol.vercel.app/">firstcommit-indol.vercel.app</a> ·
+          GitHub: <a href="https://github.com/piushisharma/firstcommit">github.com/piushisharma/firstcommit</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Open Source Activity</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Verified Public Pull Requests</span>
+          <span class="entry-date">Oct – Dec 2026</span>
+        </div>
+        <ul>
+          <li><strong>NST-DEVFORGE/DevForge #198:</strong> Add profile metadata <span class="pr-tag merged">merged</span> (Oct 2026)</li>
+          <li><strong>NST-DEVFORGE/workbook #83:</strong> Sign/piushisharma — DevForge 10 PR Journey workbook <span class="pr-tag open">open</span> (Oct 2026)</li>
+          <li><strong>nst-org/Web-Dev-For-Beginners (forked curriculum — 5 PRs):</strong> Added documentation for <code>docsifytopdf.js</code> (#26), verified Typing Game roadmap claim (#27), documented CSS textarea height limitation (#29), fixed browser extension installation instructions (#35), and improved code editor README (#38) <span class="pr-tag open">open</span> (Dec 2026)</li>
+        </ul>
+        <div class="links-line">
+          Fork: <a href="https://github.com/piushisharma/Web-Dev-For-Beginners">github.com/piushisharma/Web-Dev-For-Beginners</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
