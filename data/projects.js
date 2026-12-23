@@ -21,7 +21,7 @@ export const PROJECTS = [
       'An interactive educational web app that walks through how a large language model turns plain text into vocabulary IDs, tokens, embeddings, and similarity plots — right inside the browser.',
     fullDescription:
       'Built to make the inner steps of an LLM feel visual and approachable instead of mysterious. Type any text, build a custom vocabulary, watch sentences split into visual token chips, and compare simple spelling-based vectors against real semantic meaning embeddings reduced to 3D.',
-    tech: ['HTML', 'CSS', 'JavaScript', 'Plotly.js', 'Transformers.js'],
+    tech: ['HTML', 'CSS', 'Plotly', 'Transformers'],
     illustration: 'llm',
     githubUrl: 'https://github.com/piushisharma/llm-pipeline-explorer',
     liveUrl: 'https://llm-pipeline-explorer-nu.vercel.app/',
@@ -35,9 +35,9 @@ export const PROJECTS = [
     learnings: [
       'Understanding how computers cannot read raw text — everything begins with mapping words and pieces into numbers.',
       'Seeing the real difference between comparing words by spelling versus comparing them by semantic meaning.',
-      'Practicing DOM manipulation, modular JavaScript functions, and integrating browser-based ML libraries without a backend.'
+      'Practicing interactive web interfaces and integrating browser-based ML libraries without a backend.'
     ],
-    note: 'Single-file HTML/CSS/JS interactive explorer deployed on Vercel.'
+    note: 'Single-file HTML/CSS interactive explorer deployed on Vercel.'
   },
   {
     id: 'digital-detective',
@@ -115,7 +115,7 @@ export const PROJECTS = [
       'My fork of nst-org/Web-Dev-For-Beginners — an open-source web development curriculum I am learning from while submitting documentation and verification pull requests.',
     fullDescription:
       'I did not create this original curriculum — it is forked from nst-org/Web-Dev-For-Beginners (24 lessons across 12 weeks). I use this fork to practice real collaborative open-source workflows: reading existing docs carefully, checking instructions, creating focused branches, and opening clear pull requests.',
-    tech: ['Git', 'GitHub', 'Markdown', 'HTML', 'CSS', 'JavaScript'],
+    tech: ['Git', 'GitHub', 'Markdown', 'HTML', 'CSS'],
     illustration: 'opensource',
     githubUrl: 'https://github.com/piushisharma/Web-Dev-For-Beginners',
     liveUrl: null,

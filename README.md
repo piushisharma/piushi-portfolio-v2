@@ -10,7 +10,7 @@ A cozy, dreamy, Pinterest-inspired personal portfolio for **Piushi Sharma**, a f
 - **Easy-to-expand Project Gallery** driven by [`data/projects.js`](./data/projects.js) with category filters, bespoke SVG artwork previews, and a project details modal showcasing **What I Learned**.
 - **Verified projects & open-source PR log** pulled honestly from [`github.com/piushisharma`](https://github.com/piushisharma) — no invented proficiency scores, stats, or unmerged PR claims.
 - **Interactive "Currently Learning ☁️" notebook checklist** saved locally via `localStorage`.
-- **Responsive, fast, and accessible** pure HTML, CSS, and ES6 JavaScript (zero build step needed!).
+- **Responsive, fast, and accessible** pure HTML and CSS (zero build step needed!).
 
 ## 🗂️ Structure
 
